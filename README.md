@@ -12,23 +12,24 @@ Predicts customer churn probability based on features like credit score, geograp
 
 
 How it works: 
-'''
+```
 -Preprocessed data with OneHotEncoder/LabelEncoder for categorical features and StandardScaler for numerical ones
 -Built an ANN using Keras/TensorFlow
 -Tuned hyperparameters with GridSearchCV + KerasClassifier
 -Used early stopping during training to prevent overfitting
--Deployed the trained model on Streamlit Cloud '''
+-Deployed the trained model on Streamlit Cloud
+```
 
 Tech Stack: 
 Python · TensorFlow/Keras · Scikit-learn · Pandas · Streamlit
 
 
 Run locally: 
-'''
+```
 git clone https://github.com/munjeshivika-ui/Churn-prediction-ANN-classification.git
 cd Churn-prediction-ANN-classification
 pip install -r requirements.txt
-streamlit run app.py '''
-
+streamlit run app.py 
+```
 Results :
 Achieved 85.8% accuracy on the test set.
